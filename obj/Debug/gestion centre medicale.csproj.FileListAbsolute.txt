@@ -1,0 +1,56 @@
+C:\Users\user\Desktop\projet frame\gestion centre medicale\bin\Debug\gestion centre medicale.exe.config
+C:\Users\user\Desktop\projet frame\gestion centre medicale\bin\Debug\gestion centre medicale.exe
+C:\Users\user\Desktop\projet frame\gestion centre medicale\bin\Debug\gestion centre medicale.pdb
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form1.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form2.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Properties.Resources.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.csproj.GenerateResource.cache
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.exe
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.pdb
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form3.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form4.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\GestionCentreMedical.modif_med.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.ajout_patient.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.modif_patient.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.supp_patient.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.ajout_secretaire.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.supp_secretaire.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.ajouter_dispo.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.modifier_dispo.resources
+C:\Users\user\Desktop\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.supprimer_dispo.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\bin\Debug\gestion centre medicale.exe.config
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\bin\Debug\gestion centre medicale.exe
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\bin\Debug\gestion centre medicale.pdb
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.csproj.AssemblyReference.cache
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.ajouter_dispo.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.ajout_patient.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form1.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form2.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form3.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Form4.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\GestionCentreMedical.modif_med.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.modif_patient.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.Properties.Resources.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.supprimer_dispo.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.supp_patient.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.csproj.GenerateResource.cache
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.csproj.CoreCompileInputs.cache
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.exe
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion centre medicale.pdb
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.con_patient.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.espace_patient.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.prendre_rendezvous.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.voir_rendezvous.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.voir_dossier.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.con_medecin.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.espace_medecin.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.voir_emploi_temps.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.ajout_document.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.faire_consultation.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.voir_factures.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.suivi_factures.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.suivi_consultations.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.analyse_tendances.resources
+C:\JOJO\LNIG\Semestre 4\2- Frame\projet frame\gestion centre medicale\obj\Debug\gestion_centre_medicale.ajout_medecin.resources
